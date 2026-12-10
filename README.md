@@ -1,6 +1,6 @@
 # Micheal Olatunji Okanlawon
 
-Industrial Physics graduate, Covenant University, Nigeria. Interested in atmospheric physics, climate data and power systems.
+Industrial Physics graduate. Interested in atmospheric physics, climate data and power systems.
 
 ## Projects
 
