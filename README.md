@@ -1,35 +1,20 @@
-## 👋 Hi! I'm Okanlawon Micheal Olatunji (Ejanla)
+# Micheal Olatunji Okanlawon
 
+Industrial Physics graduate, Covenant University, Nigeria. Interested in atmospheric physics, climate data and power systems.
 
-**ML Engineer (Energy & Climate)  | Industrial Physics Backgraound | Building Predictive Models for Real-World Systems**
+## Projects
 
-I’m a machine learning practitioner with a strong interest in how machines learn patterns from data. I enjoy building predictive models, exploring datasets, and creating visual insights that turn raw data into clear, useful conclusions.
+**[abuja-water-vapour](https://github.com/okanlawon21/abuja-water-vapour)**
+Ten years of daily weather data for Abuja, 2015–2024: the yearly cycle and the trend of water-vapour pressure, compared with NASA's MERRA-2 reanalysis. An extension of my final-year project.
 
-Growing up in Nigeria, my love for mathematics and critical thinking led me to pursue AI and machine learning. I’m currently working mainly with **Python**, **pandas**, **scikit-learn**, and **Matplotlib/Seaborn**, and learning through research and open-source resources.
+**[Machine-Learning-Portfolio](https://github.com/okanlawon21/Machine-Learning-Portfolio)**
+Seven projects on public datasets: classification, regression, clustering and text classification.
 
-Right now, I’m focused on improving model performance, strengthening data manipulation skills, and preparing for clustering and pattern discovery.
+**Climate Change AI Summer School 2026**
+My runs of the tutorials on [downscaling climate projections](https://github.com/okanlawon21/downscaling-climate-projections), [optimal power flow](https://github.com/okanlawon21/optimal-power-flow), [weather forecasting with PiggyCast](https://github.com/okanlawon21/piggy-cast), [tsunami alerts](https://github.com/okanlawon21/intro-ai-tsunami-alerts) and [bioacoustic monitoring](https://github.com/okanlawon21/bioacoustic-monitoring).
 
-### 🛠️ Tech Stack
-`Python` `PyTorch` `scikit-learn` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Keras` `Jupyter` `Git`
+## Tools
 
-## Featured Projects
+Python (pandas, NumPy, SciPy, Matplotlib, scikit-learn, PyTorch), Jupyter, Git, OriginPro
 
-### 1) Student Academic Performance Prediction (UCI)
-- Built and compared **regression** and **classification (A/B/C)** models to predict students’ final grade (**G3**).
-- Includes EDA, leakage-aware preprocessing (dropped **G1/G2**), and imbalance-aware evaluation (macro/weighted F1 + confusion matrices).
-- Project folder:https://github.com/okanlawon21/MachineLearningProject/tree/master/student-performance-prediction
-
-### 2) Chicago Taxi Fare Prediction (Keras)
-- Explored a larger dataset, selected key features, scaled inputs, and trained a simple **Keras regression** model to predict taxi fares.
-- Tried different learning rates and compared a one-feature vs two-feature setup to see what improves MAE.
-- Notebook:https://github.com/okanlawon21/MachineLearningProject/blob/master/Machine_learning_taxi.ipynb
-
-<p>📫 <strong>Connect!</strong></p>
-
-<p>
-  🤝 <a href="https://www.linkedin.com/in/micheal-okanlawon/" target="_blank"><b>LinkedIn</b></a>
-  &nbsp;•&nbsp;
-  𝕏 <a href="https://x.com/@OlatunjiokanAI" target="_blank"><b>X</b></a>
-  &nbsp;•&nbsp;
-  📸 <a href="https://instagram.com/i_am.yane" target="_blank"><b>Instagram</b></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/micheal-okanlawon)
